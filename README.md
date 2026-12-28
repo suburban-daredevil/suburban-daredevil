@@ -16,7 +16,6 @@ Thanks for stopping by! I'm a Computer Science grad from **Virginia Tech** who l
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?&style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/sriramsrini1) &nbsp;
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://sriram-srinivasan.vercel.app/) &nbsp;
-[![ACL 2026](https://img.shields.io/badge/ACL_2026-Paper-8A2BE2?style=for-the-badge)](https://aclanthology.org/2026.findings-acl.1285/)
 
 ## 🧰 Skills
 
@@ -87,7 +86,6 @@ Here are some projects I'm particularly proud of.
     </td>
   </tr>
 </table>
-You can explore more of my work in my repositories tab!
 
 *You can explore more of my work in my repositories tab!*
 
