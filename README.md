@@ -1,12 +1,12 @@
-# Hi there, I'm Sriram Srinivasan <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px">
+# Hi there, I'm Sriram Srinivasan <img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Waving%20hand/Default/3D/waving_hand_3d_default.png" width="30px">
 
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FE428E&vCenter=true&width=520&lines=Building+agentic+AI+systems;Running+AI+on+the+edge;Researching+how+LLMs+reason;Making+LLMs+safer" alt="Agentic AI, Edge AI, AI Research, AI Safety">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=4FD1C5&vCenter=true&width=520&lines=Building+agentic+AI+systems;Running+AI+on+the+edge;Researching+how+LLMs+reason;Making+LLMs+safer" alt="Agentic AI, Edge AI, AI Research, AI Safety">
 </p>
 
 Thanks for stopping by! I'm a Computer Science grad from **Virginia Tech** who loves building with AI. My work has taken me in three directions. I build **AI agents** that reason and use tools, I run models on **edge devices** where privacy and efficiency matter, and I **research how LLMs actually think** and how to make them safer.
 
-## What I Work On
+## 🧭 What I Work On
 
 * **Agentic AI.** I build multi-step agent workflows with LangGraph, tool calling and RAG, from a no-code agentic workflow platform called BotFlow to **Ducky**, a RAG assistant that cites its sources.
 * **Edge AI.** I make models small and fast enough to run on-device. My MS thesis, **Nova**, runs a LoRA fine-tuned, quantized vision-language model entirely on an NVIDIA Jetson, and my ICMLDE 2023 paper trains models with federated learning across microcontrollers.
@@ -18,7 +18,7 @@ Thanks for stopping by! I'm a Computer Science grad from **Virginia Tech** who l
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sriramdav1729@gmail.com) &nbsp;
 [![ACL 2026](https://img.shields.io/badge/ACL_2026-Paper-8A2BE2?style=for-the-badge)](https://aclanthology.org/2026.findings-acl.1285/)
 
-## 🛠️ Skills
+## 🧰 Skills
 
 Here are the technologies I work with most:
 
@@ -46,7 +46,7 @@ Here are the technologies I work with most:
 
 ---
 
-## ✨ Selected Projects
+## 🔭 Selected Projects
 
 Here are some projects I'm particularly proud of.
 
@@ -94,14 +94,14 @@ Here are some projects I'm particularly proud of.
 
 ---
 
-## 📄 Publications
+## 📚 Publications
 
 * **Do LLMs Overthink Basic Math Reasoning?** Findings of ACL 2026 · [Paper](https://aclanthology.org/2026.findings-acl.1285/)
 * **Federated Learning for Hospital Length-of-Stay Prediction on Arduino Nano 33 BLE Sense** ICMLDE 2023 · [Paper](https://doi.org/10.1016/j.procs.2024.04.065)
 
 ---
 
-### 📫 Get In Touch
+### 🤝 Get In Touch
 
 * **LinkedIn** [linkedin.com/in/sriramsrini1](https://www.linkedin.com/in/sriramsrini1)
 * **Email** [sriramdav1729@gmail.com](mailto:sriramdav1729@gmail.com)
