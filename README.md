@@ -49,7 +49,6 @@ Here are the technologies I work with most:
 ## 🔭 Selected Projects
 
 Here are some projects I'm particularly proud of.
-
 <table border="0" cellpadding="10">
   <tr valign="top">
     <td width="33%">
@@ -69,7 +68,6 @@ Here are some projects I'm particularly proud of.
     </td>
   </tr>
 </table>
-
 <table border="0" cellpadding="10">
   <tr valign="top">
     <td width="33%">
@@ -89,6 +87,7 @@ Here are some projects I'm particularly proud of.
     </td>
   </tr>
 </table>
+You can explore more of my work in my repositories tab!
 
 *You can explore more of my work in my repositories tab!*
 
